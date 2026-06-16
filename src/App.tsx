@@ -9,6 +9,7 @@ export default function App() {
     <Router>
       <PCBCursor />
       <Routes>
+        // 
         <Route path="/" element={<Home />} />
         <Route path="/shop" element={<Shop />} />
         <Route path="/product/:id" element={<ProductDetail />} />
